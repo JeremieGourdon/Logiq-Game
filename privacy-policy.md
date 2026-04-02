@@ -14,7 +14,7 @@ By downloading or using the App, you agree to this Privacy Policy.
 
 The App is operated by an individual developer (sole operator) based in France, subject to French law and European Union regulations including the General Data Protection Regulation (GDPR).
 
-Contact: [YOUR EMAIL ADDRESS]
+Contact: gourdonjeremie@gmail.com
 
 ---
 
